@@ -1,0 +1,3 @@
+Check,Group_A,Group_B,Diff,p_value
+Observational DiD (Night Adopters vs Non),-0.0148,0.0382,-0.053,0.08889780166648435
+Causal ITT (free_delivery vs control post-launch day orders),3.4539,3.4213,0.0326,0.2751700305902763

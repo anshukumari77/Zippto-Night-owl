@@ -1,0 +1,24 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large raw/processed data (optional: keep READMEs, ignore large CSVs if needed, or track processed small CSVs)
+# Note: Keeping data/raw/*.csv ignored if >50MB, or tracking all small files. orders.csv is ~37MB (<100MB GitHub limit),
+# but let's ignore data/raw/*.csv and data/raw/*.json? Wait: if someone clones the repo, having data/raw/ or instructions in data/README.md is great.
+# Let's ignore only temp files and checkpoints so the repo stays clean.
+*.tmp
+*.log

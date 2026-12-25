@@ -1,0 +1,8 @@
+step_order,step_name,rows_before,rows_after,rows_removed_or_fixed,notes
+1,Raw orders.csv rows,340249,340249,0,"Initial raw dataset across 16 weeks (Aug 3 - Nov 22, 2026)"
+2,UTC timestamps converted to IST,340249,340249,102224,legacy_pos rows stamped in UTC (Z) converted to Asia/Kolkata (+05:30)
+3,City spellings standardized,340249,340249,102359,"Normalized Bangalore/BLR, Bombay/mumbai, Gurgaon/gurugram, Hyd/hyderabad"
+4,Test orders removed (is_test = TRUE),340249,339332,917,Removed internal QA/test orders flagged is_test=TRUE
+5,Duplicate order_id rows removed,339332,335647,3685,Deduplicated exact and cross-system (app vs legacy_pos) order_id duplicates
+6,Cancelled orders excluded,335647,326986,8661,Excluded non-fulfilled CANCELLED orders from delivered order analysis
+7,Refund (-R) rows linked to parent orders,326986,316981,10005,Stripped -R suffix and joined negative refund GMV to parent DELIVERED order
